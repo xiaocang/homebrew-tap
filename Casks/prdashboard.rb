@@ -1,6 +1,6 @@
 cask "prdashboard" do
-  version "1.9.2"
-  sha256 "0b424f2bcf2c59554abfb8131c2bfefa47026a0bcebe585efd4c9766d199795a"
+  version "1.9.3"
+  sha256 "5eb5c97fd2cdd253458e05daf431b7ca2b9cd5643f80ac630c409bb5b761b8fa"
 
   url "https://github.com/ghpr-lab/ghpr-view/releases/download/v#{version}/PRDashboard-#{version}.zip"
   name "PRDashboard"
